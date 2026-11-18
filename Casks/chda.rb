@@ -1,8 +1,8 @@
 # Homebrew cask for chda. Lives in the tap repository; this copy is the
 # template the release workflow fills in (version and sha256).
 cask "chda" do
-  version "1.8.0"
-  sha256 "b7d2063c489b8d0fc30eaba97e41198ed7f4f9d8c4a6a80bbbf76d250272a6ca"
+  version "1.9.0"
+  sha256 "74c8230435ccddf97c24859bd8b6d70e5c80b23dfdf91f0179acf027abc4941c"
 
   url "https://github.com/magicsih/chda/releases/download/v#{version}/chda-#{version}-macos-universal.zip"
   name "chda"
